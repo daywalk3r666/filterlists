@@ -1,9 +1,9 @@
 ! Title: Mittelhessen.de
 ! Description: Macht die Webseite benutzerfreundlicher
 ! Format: syntax
-! Entries: 11
-! Version: 0.1
-! Updated: Feb 12 2026
+! Entries: 17
+! Version: 0.2
+! Updated: Feb 25 2026
 
 mittelhessen.de###content > article.view:nth-child(3) > div > main:nth-child(2) > section.storyPage__mainContent > div:first-child > div.paywall__paywallGridElement > div.storyElementWrapper:nth-child(5) > div.storyElementWrapper__container:nth-child(10) > div.storyElementWrapper__element > div.--small.contentWrapper > section.opinaryEmbed > section.embedContent.opinaryEmbed__content > div.embedContent__iframeWrapper > iframe.--styled.cmplazyload.embedContent__iframe
 mittelhessen.de###content > article.view:nth-child(3) > div > aside:nth-child(3) > footer > div.recommendations.storyPageFooter__recommendations:nth-child(2)
@@ -15,3 +15,10 @@ mittelhessen.de###content > article.view:nth-child(3) > div > main:nth-child(2) 
 mittelhessen.de###main-footer > div.--extraLarge.contentWrapper.mainFooter__wrapper > section.mainFooter__services:last-child
 mittelhessen.de###content > article.view:nth-child(3) > div > aside:nth-child(3) > footer
 mittelhessen.de###content > main.view:nth-child(2) > section.frontpageOverview > section.frontpageOverview__child:nth-child(13) > div.blockWrapper
+mittelhessen.de###offer_28a74357e199d78a3054-0
+mittelhessen.de###mainFooterComposerPosition > div.tp-container-inner
+mittelhessen.de###main-footer > div.--extraLarge.contentWrapper.mainFooter__wrapper > section.mainFooter__content:first-child
+mittelhessen.de###content > article.view:nth-child(3) > div > main:nth-child(2) > section > div:nth-child(2) > div > div:nth-child(5) > div:nth-child(6) > div > div > aside > div:first-child > div:last-child > div > div
+mittelhessen.de###content > article.view:nth-child(3) > div > main:nth-child(2) > section > div:nth-child(2) > div > div:nth-child(5) > div:nth-child(6) > div > div > aside
+mittelhessen.de###offer_56267f7e2b9bc215c40e-0
+mittelhessen.de###headerComposerPosition > div.tp-container-inner
