@@ -3,7 +3,7 @@
 ! Format: syntax
 ! Entries: 17
 ! Version: 0.2
-! Updated: Feb 25 2026
+! TimeUpdated: 2026-12-07T10:16:38+00:00
 
 mittelhessen.de###content > article.view:nth-child(3) > div > main:nth-child(2) > section.storyPage__mainContent > div:first-child > div.paywall__paywallGridElement > div.storyElementWrapper:nth-child(5) > div.storyElementWrapper__container:nth-child(10) > div.storyElementWrapper__element > div.--small.contentWrapper > section.opinaryEmbed > section.embedContent.opinaryEmbed__content > div.embedContent__iframeWrapper > iframe.--styled.cmplazyload.embedContent__iframe
 mittelhessen.de###content > article.view:nth-child(3) > div > aside:nth-child(3) > footer > div.recommendations.storyPageFooter__recommendations:nth-child(2)
